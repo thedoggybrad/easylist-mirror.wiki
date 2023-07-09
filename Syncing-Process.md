@@ -1,3 +1,4 @@
+# Syncing Process
 ## Check the Recent Workflow Runs
 [![Routine Sync of EasyList Mirror](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml/badge.svg?branch=main)](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml)
 
