@@ -16,6 +16,14 @@ Cause: Undetermined (Possibly Server Crashes)<br>
 Solution: Backup Solutions works as expected<br>
 Note: Mitigated by Backup Solutions
 
+### July 9, 2023 - Approximately 5:00PM
+Status: ✓Resolved<br>
+Issue: The Backup Solution is not working at all since it was created. It returns HTTP 401 on InfinityFree's native cronjob.<br>
+Cause: Improper Configuration of the PHP Script<br>
+Solution: Configuration was fixed.<br>
+Note: Not discovered until 9:20PM.
+
+
 ### July 9, 2023 - 1:45PM and 4:30PM
 Status: ✓Resolved<br>
 Issue: Backup Solution is down for almost 25 minutes or more.<br>
