@@ -32,7 +32,7 @@ Solution: No need<br>
 Note: No Effect. Backup no.2 (000WebHost)
 
 ### July 9, 2023 - 8:45AM
-Status: ✓Resolves<br>
+Status: ✓Resolved<br>
 Issue: Main Solution is down for 3 to 6 minutes.<br>
 Cause: Undetermined (Possible Server Overload)<br>
 Solution: Mitigated by Backup Solutions<br>
