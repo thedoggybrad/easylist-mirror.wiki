@@ -1,7 +1,7 @@
 # EasyList Mirror (Unofficial)
-An unofficial mirror for EasyList family of AdBlock filterlists by TheDoggyBrad Software Lab.
+Welcome to the wiki! Here's the links to get started.
 
-## Learn More
+## More Information
 More Information about this unofficial mirror.<br>
 https://github.com/thedoggybrad/easylist-mirror/wiki/More-Information
 
