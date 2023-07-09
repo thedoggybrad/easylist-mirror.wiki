@@ -10,18 +10,18 @@ Solution: Github automatically revoked the PATs and I just generated a new one f
 Note: Nothing was compromised.
 
 ### July 9, 2023 - 8:00PM
-Status: ✓Mitigated<br>
+Status: ✓Resolved<br>
 Issue: For 3 minutes the syncing stopped.<br>
 Cause: Undetermined (Possibly Server Crashes)<br>
 Solution: Backup Solutions works as expected<br>
-Note: None
+Note: Mitigated by Backup Solutions
 
 ### July 9, 2023 - 1:45PM and 4:30PM
-Status: ✓No Effect<br>
+Status: ✓Resolved<br>
 Issue: Backup Solution is down for almost 25 minutes or more.<br>
 Cause: Undetermined (Possibly Website Sleep Time)<br>
 Solution: No need<br>
-Note: Backup no.2 (000WebHost)
+Note: No Effect. Backup no.2 (000WebHost)
 
 ### July 8, 2023 - Unknown Time(s)
 Status: ✓Resolved<br>
