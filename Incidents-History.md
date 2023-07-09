@@ -1,6 +1,7 @@
 # Incidents History
 Note: All Date and Times used are in UTC+8.<br>
-Important: Only known or logged incidents are being shown here.<br><br>
+Important: Only known or logged incidents are being shown here.<br>
+Be the one to first know about incidents about cronjobs at https://z9g5tjtn.status.cron-job.org/ and Github Actions on https://www.githubstatus.com/.<br><br>
 
 ### July 9, 2023 - 8:18PM
 Status: ✓Resolved<br>
