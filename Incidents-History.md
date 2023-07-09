@@ -25,7 +25,7 @@ Note: Backup no.2 (000WebHost)
 
 ### July 8, 2023 - Unknown Time(s)
 Status: ✓Resolved<br>
-Issue: Main Server is down for no more than 10 minutes for 3 to 5 times. This causes some minimal effect of syncing delays.<br>
+Issue: Main Solution is down for no more than 10 minutes for 3 to 5 times. This causes some minimal effect of syncing delays.<br>
 Solution: Nothing (Since there's no mitigation plans available yet at this time)<br>
-Note: Logged by Cron-job.org but time is unknown. 
+Note: Logged by Cron-job.org but time is unknown. Main Solution (X10 Hosting - x14 server)
 
