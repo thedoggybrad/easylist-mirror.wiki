@@ -1,5 +1,5 @@
 # Incidents History
-Note: All Date and Times used are in UTC+8.<br>
+Note: All Date and Times used are in UTC+8.<br><br>
 
 ### July 9, 2023 - 8:18PM
 Status: ✓Resolved<br>
