@@ -19,6 +19,6 @@ Note: None
 ### July 9, 2023 - 1:45PM and 4:30PM
 Status: ✓No Effect<br>
 Issue: Backup Solution is down for almost 25 minutes or more.<br>
-Cause: Undetermined<br>
+Cause: Undetermined (Possibly Website Sleep Time)<br>
 Solution: No need<br>
 Note: Backup no.2 (000WebHost)
