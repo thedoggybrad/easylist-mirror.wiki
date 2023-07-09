@@ -35,7 +35,7 @@ Note: No Effect. Backup no.2 (000WebHost)
 Status: ✓Resolves<br>
 Issue: Main Solution is down for 3 to 6 minutes.<br>
 Cause: Undetermined (Possible Server Overload)<br>
-Solution: Mitigates by Backup Solutions<br>
+Solution: Mitigated by Backup Solutions<br>
 Note: X10 Hosting (x14 server). Logged by cron-job.org.
 
 ### July 8, 2023 - Unknown Time(s)
