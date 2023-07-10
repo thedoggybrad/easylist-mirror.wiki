@@ -16,9 +16,5 @@ https://github.com/thedoggybrad/easylist-mirror/wiki/Syncing-Process
 ## Code Transparency
 Open-Source projects must be transparent and here they are.<br>
 https://github.com/thedoggybrad/easylist-mirror/wiki/Code-Transparency
-
-## Incidents History
-The history of known incidents.<br>
-https://github.com/thedoggybrad/easylist-mirror/wiki/Incidents-History
 <br><br>
 ©2023-Present TheDoggyBrad Software Lab. All Rights Reserved.
