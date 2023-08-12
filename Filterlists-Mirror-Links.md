@@ -1,5 +1,5 @@
 ## Disclaimer
-TheDoggyBrad Software Lab is not affiliated or involved in the production, development and maintenance of these filterlists in this unofficial mirror. They are owned by their respective owners. 
+TheDoggyBrad Software Lab is not affiliated or involved in the production, development and maintenance of these filterlists in this unofficial mirror. They are owned by their respective owners and these filterlists are just provided in this unofficial mirror as they are open-source provided.
 
 # Filterlists included in this mirror
 ### EasyList
