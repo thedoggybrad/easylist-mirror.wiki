@@ -3,7 +3,7 @@
 [![Routine Sync of EasyList Mirror](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml/badge.svg?branch=main)](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml)
 
 ### Important
-Since August 13, 2023 the responsibilities for syncing the mirrors has been passed from accounts with the usernames "actions-user" and "thedoggybrad" to the EasyList Mirror Syncing Bot.
+Since August 13, 2023 the responsibilities for syncing this unofficial mirror has been passed from accounts of Github Actions (actions-user) and TheDoggyBrad Software Lab (thedoggybrad) to the EasyList Mirror Syncing Bot. This change had been done for security purposes.
 
 ## Syncing Schedule Methods
 To prevent the possible unreliability of this unofficial mirror, I setted up some solutions for it to become more reliabile.<br>
