@@ -2,6 +2,9 @@
 ## Check the Recent Workflow Runs
 [![Routine Sync of EasyList Mirror](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml/badge.svg?branch=main)](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml)
 
+### Important
+Since August 13, 2023 the responsibilities for syncing the mirrors has been passed from accounts with the usernames "actions-user" and "thedoggybrad" to the EasyList Mirror Syncing Bot.
+
 ## Syncing Schedule Methods
 To prevent the possible unreliability of this unofficial mirror, I setted up some solutions for it to become more reliabile.<br>
 1.) PHP script on X10 hosting via cron-job.org (Main)<br>
