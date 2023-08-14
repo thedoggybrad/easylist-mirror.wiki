@@ -3,7 +3,7 @@
 [![Routine Sync of EasyList Mirror](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml/badge.svg?branch=main)](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml)
 
 ## Syncing Schedule Methods
-To prevent this unofficial mirror's possible unreliability, I set up some solutions for it to become more reliable. All commits related to the unofficial filters must only be committed by @syncbot-easylistmirror only.<br>
+To prevent this unofficial mirror's possible unreliability, I set up some solutions for it to become more reliable. <br>
 1.) PHP script on X10 hosting via cron-job.org (Main)<br>
 A scheduled cron job on cron-job.org that runs every 3 minutes and it runs a PHP script hosted on X10 hosting (x14 server). The said script will trigger the Github Action workflow via the Personal Access Token.<br><br>
 2.) PHP script on X10 hosting via cron-job.org (Backup)<br>
@@ -20,3 +20,10 @@ A scheduled cron job on X10 Hosting's native cronjobs that runs every 60 minutes
 ## Further Resources (For Uptime Monitoring)
 •Github Status: https://www.githubstatus.com/ <br>
 •The cron job monitor: https://z9g5tjtn.status.cron-job.org/
+
+## Commit Authors
+### Currently Authorized Commit Authors
+1.) @syncbot-easylistmirror (Bot) is the primary account authorized to make changes on the filterlists, wikis and readmes.<br>
+2.) @thedoggybrad (Human) is authorized only on making changes on the wikis and readmes, but if needed (like the bot account fails) this account is authorized to make changes on the filterlists.
+### Formerly Authorized Commit Authors
+1.) @actions-user (Bot) is aj account from Github which is now replaced by @syncbot-easylistmirror and is no longer used. The repo's main branch has been reset to remove the references of this account's commits.
