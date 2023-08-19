@@ -1,5 +1,5 @@
 ### Important
-The accuracy of this part of the wiki has been affected by a recent incident related to Github's takedown of @syncbot-easylistmirror. Currently, @actions-user take over again on the syncing process and triggered by the unreliable Github cronjob scheduler. Sorry for the inconvenience.
+The accuracy of this page of the wiki has been affected by a recent incident related to Github's takedown of @syncbot-easylistmirror. Currently, @actions-user take over again on the syncing process and triggered by the unreliable Github cronjob scheduler. Yes, this wiki page is useless atleast for now because this important notice sums the current temporary setup for the syncing process. Sorry for the inconvenience.
 
 # Syncing Process
 ## Check the Recent Workflow Runs
