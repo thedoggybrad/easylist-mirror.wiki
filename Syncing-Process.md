@@ -1,3 +1,6 @@
+### Important
+The accuracy of this part of the wiki has been affected by a recent incident related to Github's takedown of @syncbot-easylistmirror. Currently, @actions-user take over again on the syncing process and triggered by the unreliable Github cronjob scheduler. Sorry for the inconvenience.
+
 # Syncing Process
 ## Check the Recent Workflow Runs
 [![Routine Sync of EasyList Mirror](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml/badge.svg?branch=main)](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml)
