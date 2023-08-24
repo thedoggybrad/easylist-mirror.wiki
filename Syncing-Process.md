@@ -1,6 +1,3 @@
-### Important
-The accuracy of this page of the wiki has been affected by a recent incident related to Github's takedown of @syncbot-easylistmirror. Currently, @actions-user take over again on the syncing process and triggered by the unreliable Github cronjob scheduler. Yes, this wiki page is useless atleast for now because this important notice sums the current temporary setup for the syncing process. Sorry for the inconvenience.
-
 # Syncing Process
 ## Check the Recent Workflow Runs
 [![Routine Sync of EasyList Mirror](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml/badge.svg?branch=main)](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml)
@@ -26,7 +23,7 @@ A scheduled cron job on X10 Hosting's native cronjobs that runs every 60 minutes
 
 ## Commit Authors
 ### Currently Authorized Commit Authors
-1.) @syncbot-easylistmirror (Bot/Human Operator) is the primary account authorized to make changes on the filterlists, wikis and readmes.<br>
-2.) @thedoggybrad (Human Operator) is authorized only on making changes on the wikis and readmes, but if needed (like the bot account fails) this account is authorized to make changes on the filterlists.
+1.) @thedoggybrad (Human and Bot Operator) is an account that is controlled by a human and a computer system (bot). Before it is just the manager and not directly responsible for the sync but after the "Github bot account takedown incident", this account is now responsible to all the processes in this repository. The processes and systems formerly used in @actions-user and @syncbot-easylistmirror is now been takeoveres to this account.
 ### Formerly Authorized Commit Authors
-1.) @actions-user (Bot Operator) is an account from Github Actions which is now replaced by @syncbot-easylistmirror and is no longer used. The repo's main branch has been reset to remove the references of this account's commits.
+1.) @actions-user (Bot Operator) is an account from Github Actions which is now replaced by @syncbot-easylistmirror and is no longer used. The repo's main branch has been reset to remove the references of this account's commits.<br>
+2.) @syncbot-easylistmirror (Bot Operator) is an account that is I am operating before it was taken down by Github themselves due to duplicate accounts. This is now replaced by my main account @thedoggybrad operated by the same system I am using for this bot before.
