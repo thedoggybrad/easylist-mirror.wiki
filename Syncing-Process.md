@@ -23,7 +23,7 @@ A scheduled cron job on X10 Hosting's native cronjobs that runs every 60 minutes
 
 ## Commit Authors
 ### Currently Authorized Commit Authors
-1.) @thedoggybrad (Human and Bot Operator) is an account that is controlled by a human and a computer system (bot). Before it is just the manager and not directly responsible for the sync but after the "Github bot account takedown incident", this account is now responsible to all the processes in this repository. The processes and systems formerly used in @actions-user and @syncbot-easylistmirror is now been takeoveres to this account.
+1.) @thedoggybrad (Human and Bot Operator) is an account that is controlled by a human and a computer system (bot). Before it is just the manager and not directly responsible for the sync but after the "Github bot account takedown incident", this account is now responsible to all the processes in this repository. The processes and systems formerly used in @actions-user and @syncbot-easylistmirror is now been takeovered to this account.
 ### Formerly Authorized Commit Authors
 1.) @actions-user (Bot Operator) is an account from Github Actions which is now replaced by @syncbot-easylistmirror and is no longer used. The repo's main branch has been reset to remove the references of this account's commits.<br>
 2.) @syncbot-easylistmirror (Bot Operator) is an account that is I am operating before it was taken down by Github themselves due to duplicate accounts. This is now replaced by my main account @thedoggybrad operated by the same system I am using for this bot before.
