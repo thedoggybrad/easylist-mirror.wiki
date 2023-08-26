@@ -21,9 +21,10 @@ A scheduled cron job on X10 Hosting's native cronjobs that runs every 60 minutes
 •Github Status: https://www.githubstatus.com/ <br>
 •The cron job monitor: https://z9g5tjtn.status.cron-job.org/
 
-## Commit Authors
-### Currently Authorized Commit Authors
-1.) @thedoggybrad (Human and Bot Operator) is an account that is controlled by a human and a computer system (bot). Before it is just the manager and not directly responsible for the sync but after the "Github bot account takedown incident", this account is now responsible to all the processes in this repository. The processes and systems formerly used in @actions-user and @syncbot-easylistmirror is now been takeovered to this account.
-### Formerly Authorized Commit Authors
-1.) @actions-user (Bot Operator) is an account from Github Actions which is now replaced by @syncbot-easylistmirror and is no longer used.<br>
-2.) @syncbot-easylistmirror (Bot Operator) is a bot account I am operating before it was taken down by Github and currently replaced by my main account @thedoggybrad operated using the same system I am using for this bot before.
+# Commit Authors
+## Currently Authorized Commit Authors
+1.) @syncbot-easylistmirror (Bot/Human Operator) is the primary account authorized to make changes on the filterlists, wikis and readmes. Formerly takedowned by Github but it is now restored. <br>
+2.) @thedoggybrad (Human Operator) is authorized only on making changes on the wikis and readmes, but if needed (like the bot account fails) this account is authorized to make changes on the filterlists. Formerly handles everything on the syncing process when the bot account was tookdown.
+
+##Formerly Authorized Commit Authors
+1.) @actions-user (Bot Operator) is an account from Github Actions which is now replaced by @syncbot-easylistmirror and is no longer used. The repo's main branch has been reset to remove the references of this account's commits.
