@@ -26,5 +26,5 @@ A scheduled cron job on X10 Hosting's native cronjobs that runs every 60 minutes
 1.) @syncbot-easylistmirror (Bot/Human Operator) is the primary account authorized to make changes on the filterlists, wikis and readmes. Formerly takedowned by Github but it is now restored. <br>
 2.) @thedoggybrad (Human Operator) is authorized only on making changes on the wikis and readmes, but if needed (like the bot account fails) this account is authorized to make changes on the filterlists. Formerly handles everything on the syncing process when the bot account was tookdown.
 
-##Formerly Authorized Commit Authors
+## Formerly Authorized Commit Authors
 1.) @actions-user (Bot Operator) is an account from Github Actions which is now replaced by @syncbot-easylistmirror and is no longer used. The repo's main branch has been reset to remove the references of this account's commits.
