@@ -30,5 +30,5 @@ A scheduled cron job on X10 Hosting's native cronjobs that runs every 60 minutes
 1.) @actions-user (Bot Operator) is an account from Github Actions which is now replaced by @syncbot-easylistmirror and is no longer used. 
 
 ### Important Agenda(s)
-Agenda 1: The commit history from the current and former commit authors are still up except from the commits done before the history reset, that reset is done to remove unexisting Github accounts (my fault why that happens, it is a code bug) who commits something to the repo.<br>
+Agenda 1: The commit history has been resetted to remove commits made by @actions-user, which is a defunct account.<br>
 Agenda 2: @syncbot-easylistmirror has been takendown by Github in the middle of August but restored in the last week of August. By that time @actions-user takeover for 2 days and @thedoggybrad takeover until @syncbot-easylistmirror was restored.
