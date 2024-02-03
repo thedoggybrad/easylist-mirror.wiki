@@ -12,7 +12,7 @@ A supplementary filter that removes personal data trackers.<br>
 •Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easyprivacy.txt <br>
 •Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easyprivacy.txt
 
-### EasyList Cookie
+### EasyList Cookie (Fanboy Cookie Monster)
 This blocks cookie notices and other GDPR notices.<br>
 •Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easycookie.txt <br>
 •Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easycookie.txt
