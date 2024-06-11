@@ -1,1 +1,1 @@
-©2023-Present TheDoggyBrad Software Lab. All Rights Reserved.
+⊜Public Domain. No Rights Reserved. Dedicated to the public domain through the power of the UPDER-FOSDL license.
