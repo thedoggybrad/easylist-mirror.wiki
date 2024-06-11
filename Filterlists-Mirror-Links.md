@@ -79,90 +79,90 @@ A filterlist that targets Arabic ads.<br>
 
 ### EasyList Czech/Slovak
 A variant of EasyList that targets Czech and Slovak ads.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistczechandslovak.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistczechandslovak.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistczechandslovak.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistczechandslovak.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistczechandslovak.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistczechandslovak.txt)
 
 ### AdBlock Latvian
 A filterlist that blocks Latvian ads.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/latvian-list.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/latvian-list.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/latvian-list.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/latvian-list.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/latvian-list.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/latvian-list.txt)
 
 ### EasyList Hebrew
 A variant of EasyList that targets Hebrew ads.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/EasyListHebrew.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/EasyListHebrew.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/EasyListHebrew.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/EasyListHebrew.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/EasyListHebrew.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/EasyListHebrew.txt)
 
 ### Dandelion Sprout's Nordic Filters
 A filterlist that targets Norsk, Dansk, Íslenska, Føroyskt, Kalaallisut and Suomi language ads.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/NordicFiltersABP-Inclusion.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/NordicFiltersABP-Inclusion.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/NordicFiltersABP-Inclusion.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/NordicFiltersABP-Inclusion.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/NordicFiltersABP-Inclusion.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/NordicFiltersABP-Inclusion.txt)
 
 ### EasyList Lithuania
 A variant of EasyList that targets Lithianian ads.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistlithuania.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistlithuania.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistlithuania.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistlithuania.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistlithuania.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistlithuania.txt)
 
 ### EasyList Spanish
 A variant of EasyList that targets Spanish ads.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistspanish.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistspanish.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistspanish.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistspanish.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistspanish.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistspanish.txt)
 
 ### EasyList Portuguese
 A variant of EasyList that targets Portuguese ads.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistportuguese.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistportuguese.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistportuguese.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistportuguese.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistportuguese.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistportuguese.txt)
 
 ### ABPVN
 A filterlist that targets ads using the language of Vietnam.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/abpindo2.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/abpindo2.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/abpindo2.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/abpindo2.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/abpindo2.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/abpindo2.txt)
 
 ### EasyList Polish
 A variant of EasyList that targets Polish ads.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistpolish.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistpolish.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistpolish.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistpolish.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistpolish.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylistpolish.txt)
 
 ### Indian List
 A filterlist that targets Indian ads.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/indianlist.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/indianlist.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/indianlist.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/indianlist.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/indianlist.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/indianlist.txt)
 
 ### Korean List
 A filterlist that targets Korean ads.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/koreanlist.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/koreanlist.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/koreanlist.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/koreanlist.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/koreanlist.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/koreanlist.txt)
 
 ### ROList
 A filterlist that targets Românesc language ads.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/rolist.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/rolist.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/rolist.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/rolist.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/rolist.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/rolist.txt)
 
 ### EasyPrivacy (No International Domain Blocking)
 A variant of EasyPrivacy but it does not target trackers using the international domain.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easyprivacy_nointernational.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easyprivacy_nointernational.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easyprivacy_nointernational.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easyprivacy_nointernational.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easyprivacy_nointernational.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easyprivacy_nointernational.txt)
 
 ### EasyList (No Adult Sites Blocking) 
 A variant of EasyList that does not target ads on Adult sites.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylist_noadult.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylist_noadult.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylist_noadult.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylist_noadult.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylist_noadult.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylist_noadult.txt)
 
 ### EasyList (No Element Hiding)
 A variant of EasyList that does not hide the elements.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylist_noelemhide.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylist_noelemhide.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylist_noelemhide.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylist_noelemhide.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylist_noelemhide.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/easylist_noelemhide.txt)
 
 ### Fanboy Sounds
 A filterlist that blocks irritating audio (like auto-playing audio) in a website.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/fanboy-sounds.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/fanboy-sounds.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/fanboy-sounds.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/fanboy-sounds.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/fanboy-sounds.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/fanboy-sounds.txt)
 
 ### Fanboy Newsletter
 A filterlist that blocks popups requesting you to sign-up on their newsletter.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/fanboy-newsletter.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/fanboy-newsletter.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/fanboy-newsletter.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/fanboy-newsletter.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/fanboy-newsletter.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/fanboy-newsletter.txt)
 
 ### ABP Anti-Circumvention
 A filterlist that can be called as a companion to EasyList and block what EasyList can't.<br>
-•Raw: https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/abp-filters-anti-cv.txt <br>
-•Subscribe: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/abp-filters-anti-cv.txt
+•Raw: [https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/abp-filters-anti-cv.txt](https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/abp-filters-anti-cv.txt) <br>
+•Subscribe: [https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/abp-filters-anti-cv.txt](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/thedoggybrad/easylist-mirror/main/abp-filters-anti-cv.txt)
