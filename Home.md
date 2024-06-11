@@ -16,5 +16,3 @@ Know the process of syncing the filterlists automatically.<br>
 ## Code Transparency
 Open-Source projects must be transparent and here they are.<br>
 [https://github.com/thedoggybrad/easylist-mirror/wiki/Code-Transparency](https://github.com/thedoggybrad/easylist-mirror/wiki/Code-Transparency)
-<br><br>
-©2023-Present TheDoggyBrad Software Lab. All Rights Reserved.
