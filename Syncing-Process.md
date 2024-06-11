@@ -1,6 +1,6 @@
 # Syncing Process
 ## Check the Recent Workflow Runs
-[![Routine Sync of EasyList Mirror](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml/badge.svg?branch=main)](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml)
+[![Routine Sync of EasyList Mirror (Scheduled)](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml/badge.svg)](https://github.com/thedoggybrad/easylist-mirror/actions/workflows/updater.yml)
 
 ## Syncing Schedule Methods
 To prevent this unofficial mirror's possible unreliability, I set up some solutions for it to become more reliable. <br>
