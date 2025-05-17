@@ -5,7 +5,7 @@ Welcome to the wiki! Here's the links to get started.
 More Information about this unofficial mirror.<br>
 [https://github.com/thedoggybrad/easylist-mirror/wiki/More-Information](https://github.com/thedoggybrad/easylist-mirror/wiki/More-Information)
 
-## Syncing Process
+## Filterlist Update Process
 Know the process of syncing the filterlists automatically.<br>
 [https://github.com/thedoggybrad/easylist-mirror/wiki/Syncing-Process](https://github.com/thedoggybrad/easylist-mirror/wiki/Syncing-Process)
 
