@@ -1,7 +1,7 @@
 # Code Transparency
 As we all know, this project is 100% open-source. This means all the codes must be transparent.
 
-### Note
+#### Note
 The following codes has all the personal information removed that the public should not see.
 
 ## Github Workflow
